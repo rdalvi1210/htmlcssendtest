@@ -1,0 +1,71 @@
+HTML test
+1. What is the difference between <section>, <article>, and <div> tags?
+Ans : Section and article segmented tags are describe the meaning of the content and div tag is non segmented has no meaning it is used to create the block of the elements, both are same tags.
+
+2. Why do we use the <meta charset="UTF-8"> tag?
+Ans : meta charset tag is used to character encoding and 8 is common character which is used to show the special characters, symbols and others to show on webpages.
+
+3. What is the difference between inline elements and block-level elements? Give 2 examples of each.
+Ans : Inline elements always starts from the same line and block elements always start from new line and take full width of screen.
+example : inline elements : anchor tag, image tag, input tag
+block elemets : div tag, paragraph tag, Heading tags
+
+4. What is the difference between <ol>, <ul>, and <dl> lists in HTML?
+Ans : ol means oredered list, this tag used to show the list in the numbered format, ul means unordered list , this tag is used to show the list in bullted format and dl means definition list this tag is used to show the list in definition format.
+
+5. What is the difference between the <head> and <body> sections of an HTML
+document?
+Ans : head tag is used to write content that not display on the webpage like if we want to link style page, external links of fonts and all , and body section is use to write the main content that show on the webpage.
+
+6. What is the difference between <input type="radio"> and <input
+type="checkbox">?
+Ans : input type radio buttons allow only single option to select and input type check box allow multiple option to select.
+
+7. What is the purpose of the <label> tag in forms?
+Ans label tag is used to label the inputs in forms and also using id in input and for in label we can  link both input and label together if we click on label we are allow to input content in that input .
+
+8. Explain the difference between absolute URLs and relative URLs in HTML links.
+Ans : absolute url means the full url of the image from root directory or external urls and relative url means url inside the current directory menas images inside our project folder.
+
+9. What is the difference between <iframe> and <embed>?
+Ans : iframe tag is used to show external website in our own webpages like wikipedia website in out webpage and embed --
+
+10. Why do we use the <alt> attribute in <img> tags?
+Ans : alternate atrritube is used to show the alternate text of image if image not load properly due to internet connection or other.
+
+CSS test
+
+
+11. What is the difference between relative units (em/rem) and absolute units (px, pt) in
+CSS?
+Ans : Relative units of fonts are not fixed it changes relative to its parents parent element and absolute units are fixed it cannot changed.
+
+12. What is the difference between inline CSS, internal CSS, and external CSS? Which is better for large projects?
+Ans : inline css is directly written inside the opening tag and it has first priority and internal css i written in same page using style tag and it has second priority and external css is written using seperate css file and it link the html page and it has third priority.
+
+13. What is the difference between absolute, relative, and fixed positioning in CSS?
+Ans : Absolute positioning means the content take palce from top, right, bottom, left relative to its ancestor and its original place not reserved and relative positioning means content take place from top, right, bottom, left relative to its original position and its original place is reserved and fixed positioning means it is fixed in screeen it is also fixed even scrolling in the screen.
+
+14. What is the difference between display: none; and visibility: hidden;?
+Ans display none property means content is not display in webpage it not reserved its place and visibility hidden property is alsoo used to hide the content but it original place is reserved.
+
+15. What is the difference between inline-block and block elements in CSS?
+Ans : block property is used to assigned block to that content means content behave like block it takes full width and inline-block means content behave like inline element but we are allow to set height and width for that content
+
+16. What is the difference between z-index values? When does z-index not work?
+Ans z-index is used to keep content at the top if contents are overlapped if any content has highest z-index value so that content is always top position.when the contents are not overlapped z-index does not works.
+
+17. What is the difference between position: sticky; and position: fixed;?
+Ans : position sticky means if the content is sticky it is alway stick at the top of the webpage while scrolling it is specially used for navbar ans position fixed means it is fixed whereever we want while scrolling.
+
+
+18. What is the difference between flexbox and grid layout systems?
+Ans : Both are same properties but flex box is mostly used to align and  justify the content or wrap the content if we want to desing the grid designs like buttons or cards we use gird layout system because grid has more feature as compare to flexbox.
+
+19. What is the difference between min-width, max-width, and width in CSS?
+Ans : widht property is used to set width of the content and min-width and max-width is media queries is used to build repsonsive websites.
+
+20. What are pseudo-classes in CSS? Give examples like :hover, :first-child.
+Ans example :- button :hover{
+    background-color: "red",
+}

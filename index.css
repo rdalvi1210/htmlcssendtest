@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+.main {
+  height: 1200px;
+  padding-left: 80px;
+  padding-right: 80px;
+}
+
+/* Navbar  */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  height: 60px;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.menu a {
+  margin-right: 5px;
+}
+.menu a {
+  text-decoration: none;
+  color: black;
+}
+.menu a:hover {
+  color: #fe3f40;
+}
+.contact-btn {
+  padding: 10px 25px;
+  font-size: 15px;
+  font-weight: 400;
+  background-color: #fe3f40;
+  outline: none;
+  border: none;
+  color: white;
+  border-radius: 20px;
+}
+
+/* Herosection  */
+.heroSection {
+  display: flex;
+  align-items: center;
+  margin-top: 180px;
+  justify-content: space-between;
+}
+.leftSide {
+  flex-direction: column;
+  width: 48%;
+}
+.heroSection h1 {
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+.heroSection p {
+  margin-bottom: 20px;
+  line-height: 2;
+}
+h5 {
+  color: #fe3f40;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+.rightSide {
+  width: 48%;
+}
+
+.input {
+  display: flex;
+  justify-content: flex-start;
+}
+.searchSection {
+  border-radius: 30px;
+  padding: 12px;
+  background-color: #03a4ed;
+}
+.searchSection input {
+  width: 350px;
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 15px;
+  background-color: #03a4ed;
+  color: white;
+}
+.searchSection input::placeholder {
+  color: white;
+}
+.searchSection button {
+  padding: 10px 20px;
+  border: none;
+  color: #fe3f40;
+  border-radius: 20px;
+  font-weight: 200;
+}
+.burger {
+  display: none;
+}
+
+.thirdContainer img {
+  width: 100%;
+}
+
+/* Responsive  */
+
+@media screen and ((min-width: 360px) and (max-width: 700px)) {
+  .main {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .navbar {
+    gap: 20px;
+  }
+  .heroSection {
+    margin-top: 100px;
+  }
+  .menu {
+    display: none;
+  }
+  .burger {
+    display: block;
+  }
+  .heroSection {
+    flex-direction: column;
+  }
+  .heroSection h5 {
+    text-align: center;
+    font-size: 15px;
+  }
+  .heroSection .leftSide h1 {
+    font-size: 40px;
+    text-align: center;
+  }
+  .heroSection p {
+    text-align: center;
+  }
+  .heroSection .rightSide img {
+    height: 300px;
+    width: 300px;
+    margin-left: -70px;
+  }
+
+  .heroSection .input .searchSection {
+    display: flex;
+    width: 100%;
+  }
+  .searchSection input {
+    width: 45%;
+    font-size: 12px;
+  }
+  .searchSection button {
+    width: 42%;
+    padding: 5px 10px;
+  }
+  .rightSide {
+    margin-top: 50px;
+  }
+  .searchSection {
+    display: flex;
+    justify-content: space-between;
+  }
+  .heroSection .leftSide {
+    width: 100%;
+  }
+}
